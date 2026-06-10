@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#dbeafe"/>
+  <rect x="50" y="80" width="500" height="240" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="150" cy="180" r="35" fill="#2563eb"/>
+  <circle cx="280" cy="180" r="35" fill="#0d9488"/>
+  <circle cx="410" cy="180" r="35" fill="#f59e0b"/>
+  <rect x="100" y="250" width="400" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="100" y="275" width="300" height="12" rx="6" fill="#e2e8f0"/>
+  <text x="300" y="50" text-anchor="middle" fill="#1e40af" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Students Collaborating</text>
+</svg>

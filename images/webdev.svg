@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#1e293b"/>
+  <rect x="40" y="40" width="520" height="280" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="70" y="90" fill="#22c55e" font-family="monospace" font-size="18">&lt;html&gt;</text>
+  <text x="90" y="120" fill="#60a5fa" font-family="monospace" font-size="16">&lt;body&gt;</text>
+  <text x="110" y="150" fill="#f472b6" font-family="monospace" font-size="16">&lt;h1&gt;Hello&lt;/h1&gt;</text>
+  <text x="90" y="180" fill="#60a5fa" font-family="monospace" font-size="16">&lt;/body&gt;</text>
+  <text x="70" y="210" fill="#22c55e" font-family="monospace" font-size="18">&lt;/html&gt;</text>
+  <rect x="350" y="230" width="180" height="50" rx="6" fill="#2563eb"/>
+  <text x="440" y="262" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Web Development</text>
+</svg>

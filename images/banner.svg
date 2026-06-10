@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#heroBg)"/>
+  <rect x="60" y="80" width="280" height="200" rx="12" fill="#ffffff" opacity="0.12"/>
+  <rect x="380" y="120" width="340" height="12" rx="6" fill="#ffffff" opacity="0.5"/>
+  <rect x="380" y="150" width="280" height="12" rx="6" fill="#ffffff" opacity="0.35"/>
+  <rect x="380" y="180" width="320" height="12" rx="6" fill="#ffffff" opacity="0.35"/>
+  <circle cx="180" cy="320" r="50" fill="#f97316" opacity="0.85"/>
+  <circle cx="280" cy="340" r="35" fill="#ffffff" opacity="0.2"/>
+  <circle cx="620" cy="360" r="70" fill="#ffffff" opacity="0.08"/>
+  <rect x="380" y="240" width="140" height="44" rx="8" fill="#f97316"/>
+  <text x="450" y="268" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Start Learning</text>
+</svg>
